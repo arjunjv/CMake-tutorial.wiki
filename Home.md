@@ -44,13 +44,13 @@ CmakeCache.txt is created so that it can be helpful by reducing the time to buil
 
 The above-mentioned details can be visualized from the picture below.
 
-[[File:Cmake-simple-flowchart.png]]
+![Cmake simple flowchart](https://github.com/arjunjv/CMake-tutorial/blob/master/raw_data/Cmake-simple-flowchart.png)
 
 ## File Hirearchy for CMake  
 
 We will try to build **cmakeSampleProject** which tries to do addition and multiplication (user-defined functions).
 
-[[File:Compare.jpeg]]
+![Comaprision of sample CMake project before and after build](https://github.com/arjunjv/CMake-tutorial/blob/master/raw_data/Compare.jpg)
 
 
 **Note :**<br>
