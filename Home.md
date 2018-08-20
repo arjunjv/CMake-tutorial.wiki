@@ -175,13 +175,12 @@ In above example, we are overwriting the defined "CMAKE_TOOLCHAIN_FILE" with "./
 
 ## Practical Examples
 Kindly follow below mentioned flow for practical learning, to avoid confusions
-	1. basic_sample_project
-	2. intermediate_sample_project
-	3. advanced_sample_project
-	4. auto_testing_sample_project
-	5. cross_compilation_sample_project
+	1. basic_sample_project<br>
+	2. intermediate_sample_project<br>
+	3. advanced_sample_project<br>
+	4. auto_testing_sample_project<br>
+	5. cross_compilation_sample_projec<br>
 			
-
 ## References
 
 1. [For more CMake sysntax and built-in features](https://cmake.org/cmake/help/v3.0/index.html)
