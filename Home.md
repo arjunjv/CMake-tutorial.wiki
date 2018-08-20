@@ -26,7 +26,7 @@ To make it simple, you can accomplish most of the features available in CMake by
 
 ## CMakeLists.txt & Compilation Process
 
-CMake intended to be a cross-platform build process manager, so it defines it's own scripting language with certain sysntax and built-in features. CMake language is written in either **CMakeLists.txt** or file ends with file **<project_name>.cmake**.
+CMake intended to be a cross-platform build process manager, so it defines its own scripting language with certain sysntax and built-in features. CMake language is written in either **CMakeLists.txt** or file ends with file **<project_name>.cmake**.
 
     The compilation process in CMake performs two steps :
      1. Configuration
@@ -34,7 +34,7 @@ CMake intended to be a cross-platform build process manager, so it defines it's 
 
 Both Configuration and Generation (build) commands are specified in one location and are handled entirely by CMake.
 
-**Configuration** : In  this the script CMakeLists.txt is executed. This script is responsible for defining targets. Here target can be executable, library, or some other output of the build pipeline ( pipeline means the file that can help the compiler to search for the executables/libraries to link to this project which may be present in the system library, while you try to cross-compile things this will come into the picture).
+**Configuration** : In this the script CMakeLists.txt is executed. This script is responsible for defining targets. Here target can be executable, library, or some other output of the build pipeline ( pipeline means the file that can help the compiler to search for the executables/libraries to link to this project which may be present in the system library, while you try to cross-compile things this will come into the picture).
 
 If the configure step succeeds – meaning CMakeLists.txt completed without errors – CMake will generate a build pipeline using the targets defined by the script( CMakeLists.txt ). The type of build pipeline generated depends on the type of generator used.
 CmakeCache.txt is created so that it can be helpful by reducing the time to build the pipeline in future.
@@ -46,7 +46,7 @@ The above-mentioned details can be visualized from the picture below.
 
 ![Cmake simple flowchart](https://github.com/arjunjv/CMake-tutorial/blob/master/raw_data/Cmake-simple-flowchart.png)
 
-## File Hirearchy for CMake  
+## File Hierarchy for CMake  
 
 We will try to build **cmakeSampleProject** which tries to do addition and multiplication (user-defined functions).
 
@@ -66,7 +66,7 @@ Now, let's see the steps to build and run an executable for **cmakeSampleProject
 Creates CMake configuration files inside folder build.
 
     $ cmake --build build -- -j3
-Will generate the output file SampleProjectOutput  in the build folder.
+Will generate the output file SampleProjectOutput in the build folder.
 
     $ ./build/SampleProjectOutput
     Hello World
@@ -97,7 +97,7 @@ Here are some of CMake’s global variables, You should know
 
 These are some CMake commands mostly used,
 
-1. **cmake_minimum_required ()** : This command make sure the minimum CMkae version required for the build process.<br>
+1. **cmake_minimum_required ()** : This command make sure the minimum CMake version required for the build process.<br>
 An exception is raised if the command fails.<br>
 
        Ex : cmake_minimum_required (VERSION 2.6)
@@ -106,7 +106,7 @@ An exception is raised if the command fails.<br>
 
        Ex : project (Tutorial)
 
-3. **add_executable ()**	: This is the place  you say the CMake to start the comilation process.<br> 
+3. **add_executable ()** : This is the place  you say the CMake to start the compilation process.<br> 
 In the below example we say to compilation with the test.cpp.<br>
 
        Ex : add_executable(Tutorial tutorial.cpp)
@@ -137,7 +137,7 @@ In the below example we say to compilation with the test.cpp.<br>
 
        Ex : target_link_libraries (Tutorial  ${EXTRA_LIBS})
 
-10. **install ()** : specifies the rules to fallow during isntallation.can be executed externally with below command,<br>
+10. **install ()** : specifies the rules to follow during installation.can be executed externally with below command,<br>
 
         **$ make install**
 	
@@ -152,16 +152,16 @@ In the below example we say to compilation with the test.cpp.<br>
 ## CMake Options  
 Here are some options used most commonly,
 
-1. **--build <dir>** : Build a CMake-generated project binary tree.
+1. **--build <dir>**: Build a CMake-generated project binary tree.
 
-2. **-i** : Run in wizard mode, Wizard mode runs cmake interactively without a GUI.  
+2. **-i**: Run in wizard mode, Wizard mode runs CMake interactively without a GUI.  
 
 3. **-D <var>:<type>=<value>** : <br> Create a cmake cache entry. When cmake is first run in an empty build tree, it creates a CMake cache.<br>
 It is also used to overwrite the variable values during configuration step.
  
-4. **-H** : Print usage information and exit.
+4. **-H**: Print usage information and exit.
      
-5. **-B** : Points the build directory.
+5. **-B**: Points the build directory.
 
 ## Cross-Compilation with CMake   
 
@@ -174,7 +174,7 @@ Also, you have to change the Environment variables according to the path of <tar
 In above example, we are overwriting the defined "CMAKE_TOOLCHAIN_FILE" with "./sample_cross_compile_toolchain_file.cmake" using "-D" option.
 
 ## Practical Examples
-Kindly follow below mentioned flow for practical learning, to avoid confusions
+Kindly follow below-mentioned flow for practical learning, to avoid confusions
 	1. basic_sample_project<br>
 	2. intermediate_sample_project<br>
 	3. advanced_sample_project<br>
@@ -183,6 +183,6 @@ Kindly follow below mentioned flow for practical learning, to avoid confusions
 			
 ## References
 
-1. [For more CMake sysntax and built-in features](https://cmake.org/cmake/help/v3.0/index.html)
-2. [To know how to uild libraries using CMake](https://www.johnlamp.net/cmake-tutorial-4-libraries-and-subdirectories.html)
-3. [Other tutorial reference](https://cmake.org/cmake/help/v3.0/index.html
+1. [For more CMake syntax and built-in features](https://cmake.org/cmake/help/v3.0/index.html)
+2. [To know how to build libraries using CMake](https://www.johnlamp.net/cmake-tutorial-4-libraries-and-subdirectories.html)
+3. [Another tutorial reference](https://medium.com/@onur.dundar1/cmake-tutorial-585dd180109b)
